@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+    "version": 3,
+    "settings": {
+        "layout": {
+            "contentSize": "1000px",
+            "wideSize": "1200px"      
+        },
+        "color": {
+             "palette": [
+                {
+                    "slug": "traveler-dark-blue",
+                    "color": "#000638",
+                    "name": "Traveler Dark Blue"
+                },
+                {
+                    "slug": "traveler-header",
+                    "color": "#000638",
+                    "name": "Traveler Header"
+                }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "fontFamily": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Oxygen-Sans,Ubuntu,Cantarell, \"Helvetica Neue\",sans-serif",
+                    "slug": "system-font",
+                    "name": "System Font"
+                },
+                {
+                    "fontFamily": "Helvetica Neue, Helvetica, Arial, sans-serif",
+                    "slug": "helvetica-arial",
+                    "name": "Helvetica or Arial"
+                }
+            ]
+        } 
+    }
+}
